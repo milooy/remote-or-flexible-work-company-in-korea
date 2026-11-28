@@ -121,6 +121,8 @@
 | 알로카도스 | O (13:00-18:00 코어타임) | 주 1회 자유롭게 사용 | [홈페이지 및 채용공고](https://alocados.notion.site/)
 | [뤼이드(Riiid)](#뤼이드) | O (07:00 ~ 11:00 사이 자율 출퇴근) | X | [홈페이지](https://riiid.com/) / [채용공고](https://riiid.com/careers?target=c5) / [팀블로그](https://medium.com/riiid-teamblog-kr) |
 | [아슈리온코리아(Asurion Korea)](#아슈리온코리아) | O | O (매주 2회 월금 재택 / 매월 2회 패밀리데이 금요일 12시 퇴근) | [홈페이지](https://www.asurion.co.kr/) / [채용공고](https://www.asurion.co.kr/career/recruit) |
+| 글루리GLURI | x  | 원격 근무 가능 | [회사 페이지](https://www.rocketpunch.com/companies/gluri/) / [채용공고](https://www.rocketpunch.com/jobs/85011) |
+| 헤딩(HEDING) | x  | 원격 근무 가능 | [회사 페이지](https://www.heding.co.kr/) / [채용공고](https://www.peoplenjob.com/jobs/4298341?utm_campaign=google_jobs_apply&utm_medium=organic&utm_source=google_jobs_apply) |
 | [우아한형제들](#우아한형제들) | O (10:30 ~ 16:00 코어타임 외 자율) | 주 1회 사무실 출근 | [홈페이지](https://baemin.com/) / [채용공고](https://career.woowahan.com/) / [기술블로그](https://techblog.woowahan.com/) |
 | [비상교육](#비상교육) | O 08:00 ~ 19:00 자율출퇴근 | 자회사별로 주 2~3회 | [비상교육 채용 사이트](https://career.visang.com/hr) |
 
